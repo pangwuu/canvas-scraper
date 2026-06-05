@@ -1,0 +1,31 @@
+{
+  "study_hours_per_day": {
+    "monday": 3,
+    "tuesday": 2,
+    "wednesday": 3,
+    "thursday": 2,
+    "friday": 1,
+    "saturday": 4,
+    "sunday": 4
+  },
+  "daily_study_window_start": "09:00",
+  "planning_horizon_days": 28,
+  "default_hours_per_assignment": 2,
+  "gemini_model": "gemini-3.1-flash-lite",
+  "timezone": "Australia/Sydney",
+  "watched_course_ids": [
+    69865,
+    69904,
+    71328,
+    73040
+  ],
+  "due_date_overrides": {
+    "674019": "2026-06-12",
+    "684254": "2026-06-23",
+    "684255": "2026-06-23",
+    "684251": "2026-06-23",
+    "684252": "2026-06-23",
+    "684253": "2026-06-23",
+    "684256": "2026-07-15"
+  }
+}
